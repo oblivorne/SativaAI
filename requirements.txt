@@ -1,0 +1,15 @@
+python-telegram-bot==21.10
+asyncio==3.4.3
+pyrogram==2.0.106
+asyncio==3.4.3
+openai==1.63.2
+psycopg2-binary==2.9.6
+python-dotenv==1.0.0
+asyncpg==0.28.0
+beautifulsoup4==4.12.2
+requests==2.31.0
+aiohttp
+cloudscraper==1.2.71
+fake-useragent==1.2.1
+langdetect==1.0.9
+httpx
